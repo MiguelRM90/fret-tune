@@ -27,7 +27,7 @@ jobs:
       - name: Checkout pwa-ui-core library (pinned commit SHA)
         run: |
           git clone https://github.com/MiguelRM90/pwa-ui-core.git ../pwa-ui-core
-          git -C ../pwa-ui-core checkout 349f7a35d0f296ee526b90299d414fbeda9efb66
+          git -C ../pwa-ui-core checkout ae38ed94124bd5a76da7c18346278699233c59fc
 
       - name: Setup pnpm
         uses: pnpm/action-setup@fe02b34f77f8bc703788d5817da081398fad5dd2 # v4.0.0
